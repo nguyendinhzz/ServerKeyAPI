@@ -1,0 +1,17 @@
+1. CMD 
+    cargo run --release -- generate-key --uuid "550e8400-e29b-41d4-a716-446655440000" --days 30
+    # Revoke a token
+    cargo run --release -- revoke-token --token "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NTBlODQwMC1lMjliLTQxZDQtYTcxNi00NDY2NTU0NDAwMDAiLCJleHAiOjE3NjgzNDg2NTEsImlhdCI6MTc2NTc1NjY1MSwianRpIjoiZTk4YzRhODctNzc4Zi00NzI2LTllNTctODQwZDE1OGYzMzA2In0.rFyqfJnxMluGCQU3cWIajUKMjqMG_1Z3D0bPh6RmR4Y"
+2. Example
+    2025-12-14T23:56:15.863716Z  INFO serverkeyapi: Generating API key for UUID: 550e8400-e29b-41d4-a716-446655440000, days: 30
+    === API Key Generated ===
+    UUID: 550e8400-e29b-41d4-a716-446655440000
+    Days: 30
+    Key: 5f4e7b66a78afb25b57c16543c7cb7a5690cad627404970bb3f5d2adc1ec19e2
+    ========================
+
+    Running `target\release\serverkeyapi.exe revoke-token --token eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NTBlODQwMC1lMjliLTQxZDQtYTcxNi00NDY2NTU0NDAwMDAiLCJleHAiOjE3NjgzNDg2NTEsImlhdCI6MTc2NTc1NjY1MSwianRpIjoiZTk4YzRhODctNzc4Zi00NzI2LTllNTctODQwZDE1OGYzMzA2In0.rFyqfJnxMluGCQU3cWIajUKMjqMG_1Z3D0bPh6RmR4Y`
+    2025-12-15T00:14:33.995253Z  INFO serverkeyapi: Revoking token
+    === Token Revoked ===
+    Token has been successfully revoked
+    ====================
